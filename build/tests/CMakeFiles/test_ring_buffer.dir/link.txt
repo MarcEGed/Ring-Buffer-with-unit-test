@@ -1,0 +1,1 @@
+/usr/bin/c++  --coverage  --coverage CMakeFiles/test_ring_buffer.dir/test_ring_buffer.cpp.o -o test_ring_buffer  ../libring_buffer.a /usr/lib/x86_64-linux-gnu/libgtest_main.a /usr/lib/x86_64-linux-gnu/libgtest.a 

@@ -1,0 +1,6 @@
+/home/marc/ringBufferAndUnitTests/build/CMakeFiles/ring_buffer.dir
+/home/marc/ringBufferAndUnitTests/build/CMakeFiles/edit_cache.dir
+/home/marc/ringBufferAndUnitTests/build/CMakeFiles/rebuild_cache.dir
+/home/marc/ringBufferAndUnitTests/build/tests/CMakeFiles/test_ring_buffer.dir
+/home/marc/ringBufferAndUnitTests/build/tests/CMakeFiles/edit_cache.dir
+/home/marc/ringBufferAndUnitTests/build/tests/CMakeFiles/rebuild_cache.dir

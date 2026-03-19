@@ -1,0 +1,5 @@
+if(EXISTS "/home/marc/ringBufferAndUnitTests/build/tests/test_ring_buffer[1]_tests.cmake")
+  include("/home/marc/ringBufferAndUnitTests/build/tests/test_ring_buffer[1]_tests.cmake")
+else()
+  add_test(test_ring_buffer_NOT_BUILT test_ring_buffer_NOT_BUILT)
+endif()
